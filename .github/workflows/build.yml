@@ -2,7 +2,7 @@ name: build
 on: [push, workflow_dispatch]
 jobs:
   dylib:
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
       - run: xxd -i bg.jpg > bg.h
